@@ -4,16 +4,16 @@ title: about
 permalink: /about/
 ---
 
-I am currently a Software Engineer at [Q-CTRL](https://q-ctrl.com/). I was pursuing a Ph.D. in the [Department of Applied Mathematics](https://www.soe.ucsc.edu/departments/applied-mathematics). I am a [first generation college student](https://firstgen.ucsc.edu) (woot! woot!). I grew up in Tijuana/San Diego. I enjoy mountain biking, hiking, drinking coffee, eating tacos, eating Haribo gummy bears, and most recently rock climbing.
+I am a software engineer with diverse experience  software solutions for complex problems. Previously, I was at Q-CTRL and before that pursuing a Ph.D. in the [Department of Applied Mathematics](https://www.soe.ucsc.edu/departments/applied-mathematics). I am a [first generation college student](https://firstgen.ucsc.edu) (woot! woot!). I grew up in Tijuana/San Diego. I enjoy road and mountain biking, hiking, drinking coffee, eating tacos, eating Haribo gummy bears, and most recently rock climbing.
 
 ### Education
-- Applied Mathematics, M.S., University of California, Santa Cruz, Completed: December 2023
 - Applied Mathematics, Doctoral Candidate, University of California, Santa Cruz, Advanced: July 2021
+- Applied Mathematics, M.S., University of California, Santa Cruz, Completed: December 2023
 - Applied Mathematics, M.S., San Diego State University, Completed: 2017
 - Mechanical and Aerospace Engineering, B.S. University of California, Davis, Completed: 2013
 
 ### Engineering and Research Positions
-- Software Engineer, [Q-CTRL](https://q-ctrl.com/), July 2022-Present.
+- Software Engineer, [Q-CTRL](https://q-ctrl.com/), July 2022-December 20026.
 - Computer Vision Intern, [Magic Leap](https://www.magicleap.com/en-us), Summer 2021, Mentors: Frank Steinbruecker / Mohan Kandra
 - NSF Graduate Intern, [Lawrence Livermore National Laboratory](https://www.llnl.gov/), Summer 2019, Mentor: [Will Pazner](https://pazner.github.io)
 - Graduate Intern, [NASA Langley](https://www.nasa.gov/langley), Summer 2018, Mentor: Kyle Thompson
