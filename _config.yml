@@ -38,7 +38,20 @@ header_pages:
   - about.markdown
   - research.markdown
   - teaching.markdown
-  - blog.markdown
+  - projects.markdown
+
+# Each file in _projects/ becomes a page and is listed on /projects/
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: page
 
 # Build settings
 theme: minima
