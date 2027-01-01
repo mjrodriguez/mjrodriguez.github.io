@@ -1,6 +1,6 @@
 # mjrodriguez.github.io
 
-Personal website and blog built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages.
+Personal website built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages.
 
 ## Prerequisites
 
@@ -31,7 +31,23 @@ bundle exec jekyll build
 
 Output is written to `_site/`.
 
+## Adding a project
+
+Create a file in `_projects/` named `your-project.markdown`. It is published at `/projects/your-project/` and listed on the projects page, lowest `order` first:
+
+```yaml
+---
+title: "Your Project"
+summary: One or two sentences for the projects page.
+order: 3
+---
+
+Project write-up goes here.
+```
+
 ## Adding a blog post
+
+The blog is not in the navigation, but posts are still published and listed at `/blog/`.
 
 Create a file in `_posts/` named `YYYY-MM-DD-your-title.markdown`:
 
@@ -55,9 +71,10 @@ $$
 | Path | Purpose |
 |---|---|
 | `_config.yml` | Site settings (title, author, nav, plugins) |
+| `_projects/` | Project pages in Markdown |
 | `_posts/` | Blog posts in Markdown |
 | `_layouts/default.html` | Base HTML layout; loads MathJax |
 | `_includes/` | Partial templates (head, footer, social) |
 | `_sass/minima.scss` | Custom CSS overrides |
 | `assets/` | Images and favicon |
-| `*.markdown` | Top-level pages (index, about, research, teaching, blog) |
+| `*.markdown` | Top-level pages (index, about, research, teaching, projects, blog) |
